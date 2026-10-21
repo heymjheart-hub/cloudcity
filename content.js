@@ -51,7 +51,7 @@ window.SITE = {
 
       tagline: "Hiii!! do you like science??",
       intro: "Allie Darling is my sweetheart (and my little menace). She's the warmest person in any room and she means every hug. She owns Wednesdays, a pink coffee shop where a drink sometimes goes out with a secret ingredient. She rides with the Loyal Bloodline MC as a prospect, and lately she's really into science. If you go down near her, check your arm.",
-      backstory: "Allie lost her brother when she was fifteen. Law school ended over a professor named Jon, her fiancé, and then she lost her mom too. Somewhere in all that, she stopped being scared of pain and got curious about it instead. Currently dating Bishop, the leader of the Loyal Bloodline.",
+      backstory: "Allie lost her brother when she was fifteen. Law school ended over a professor named Jon, her fiancé, and then she lost her mom too. Jon isn't around anymore. Somewhere in all that, she stopped being scared of pain and got curious about it instead. Currently dating Bishop, the leader of the Loyal Bloodline.",
 
       facts: [
         ["Age",        "34"],
