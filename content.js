@@ -201,7 +201,7 @@ window.SITE = {
     title:  "Want to play in Cloud City with us?",
     text:   "Come make your own story. Join the Discord, read the rules, and I'll see you in the city.",
     button: "Join the Cloud City Discord",
-    url:    "https://discord.gg/jAxzkJy3FX"
+    url:    "https://discord.gg/YhuFGcsuNX"
   },
 
   /* ---------- ABOUT ME ---------- */
