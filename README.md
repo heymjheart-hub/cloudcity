@@ -29,3 +29,8 @@ My character page for Allie, Margo and Scarlet in Cloud City V2 RP.
 
 ## Hearts
 Hearts are saved on each viewer's own device, so everyone sees their own picks.
+
+## Creator cards
+The Cloud City creator cards are their own page, in the `creators` folder: https://heymjheart-hub.github.io/cloudcity/creators/
+
+To add a creator, put their picture in `creators/images/`, then copy the blank card at the top of `creators/creators.js` and fill it in. To link straight to one card, add `#` and their handle, like `/creators/#mjheart`.

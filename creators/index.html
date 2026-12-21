@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cloud City V2 Creators</title>
+<meta name="description" content="Meet the streamers and content creators of Cloud City V2 RP.">
+<meta property="og:title" content="Cloud City V2 Creators">
+<meta property="og:description" content="Who they play, when they're live, and where to watch.">
+<!-- The page layout. Creator cards and links are in creators.js. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="set-tag"><span>Cloud City V2 RP</span><span>Creator Series · Set 01</span></div>
+    <h1>Meet the city's<em>Creators</em></h1>
+    <p class="lede">These are the streamers and content creators bringing Cloud City to life. Flip a card to see who they play, when they're live, and where to find them.</p>
+    <svg class="skyline" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#2c2433" d="M0 46V30h40V18h22v12h30V8h18v22h26V22h40v24h20V14h14V4h10v10h14v32h40V26h28v20h22V16h36v30h18V20h20V10h12v36h44V28h30V12h26v34h22V24h34v22h20V6h14v40h40V30h26V18h30v28h16V22h38v24h24V12h18v34h30V26h44v20h22V16h28v30h40V20h20v26h26V8h16v38h38V28h30v18h20V14h34v32h44V24h26v22h40V18h22v28h33V30h31v16z"/>
+      <rect x="0" y="44" width="1200" height="2" fill="#d3203b"/>
+    </svg>
+  </header>
+  <main>
+  <section aria-labelledby="roster">
+    <h2 id="roster" class="hint" style="text-align:left;margin:0 0 16px">The Roster</h2>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Filter cards" id="filters"></div>
+      <div class="count" id="count" aria-live="polite"></div>
+    </div>
+    <div class="grid" id="grid" style="margin-top:20px"></div>
+  </section>
+  </main>
+  <section class="join" aria-labelledby="join">
+    <div>
+      <h2 id="join">Want your own card?</h2>
+      <p>Cards are for creators in the Cloud City creator program. It's free, and your follower count doesn't matter.</p>
+      <a class="cta" id="discord" target="_blank" rel="noopener">Join the Cloud City Discord</a>
+    </div>
+    <ol class="steps">
+      <li><div><strong>Create something in the city</strong><span>A stream, video, clip or post, on any platform.</span></div></li>
+      <li><div><strong>Open a ticket in the Discord</strong><span>Tell staff you want to join the creator program.</span></div></li>
+      <li><div><strong>Send your details</strong><span>Your channel links, your character and their job, your usual schedule, and a link to something you've made in the city.</span></div></li>
+      <li><div><strong>Get your card</strong><span>Once you're approved, send a picture and a short bio, and staff will add you here.</span></div></li>
+    </ol>
+  </section>
+  <footer><span>Cloud City V2 RP · Creator Series</span><span id="filled"></span></footer>
+</div>
+<!-- Loads the newest creators.js every time, so edits show up right away -->
+<script>
+  var v = Date.now();
+  document.write('<script src="creators.js?v=' + v + '"><\/script>');
+  document.write('<script src="app.js?v=' + v + '"><\/script>');
+</script>
+</body>
+</html>
