@@ -108,3 +108,15 @@ footer{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:
 }
 
 [hidden]{display:none!important}
+.ooc{margin:0;font-size:15px;color:var(--ink);border-left:3px solid var(--crimson);padding-left:12px;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.g-Police{color:#8fb8ff;background:rgba(70,130,255,.16);border-color:rgba(70,130,255,.45)}
+.g-EMS{color:#7fe0c0;background:rgba(40,190,140,.14);border-color:rgba(40,190,140,.42)}
+.g-MC{color:#f0c274;background:rgba(233,184,92,.14);border-color:rgba(233,184,92,.42)}
+.g-Civilian{color:#d8ccd4;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2)}
+.who{display:flex;gap:14px;align-items:center}
+.who>div:last-child{min-width:0;overflow-wrap:anywhere}
+.avatar{flex:none;width:104px;height:104px;border-radius:50%;overflow:hidden;border:2px solid var(--crimson);display:grid;place-items:center;background:#2a1219;font-family:var(--display);font-weight:900;font-size:38px}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.back .stats{min-height:0;overflow:auto}
+.back .bio{flex:none}
