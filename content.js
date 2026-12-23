@@ -44,19 +44,19 @@ window.SITE = {
       shortName: "Allie",
       role: "Owner of Wednesdays",
       tag: "Sugar coated",                       // little label on her card
-      cardPhoto: "images/allie-card.jpg",
-      profilePhoto: "images/allie-profile.jpg",
+      cardPhoto: "images/allie-sweater-card.jpg",
+      profilePhoto: "images/allie-sweater-profile.jpg",
       color: "#ffa6d1", color2: "#ff6fb5", background: "#1e1119",
       sparkles: "sprinkles", policeLights: false,
 
       tagline: "Hiii!! do you like science??",
-      intro: "Allie Darling is my sweetheart (and my little menace). She's the warmest person in any room and she means every hug. She owns Wednesdays, a pink coffee shop where a drink sometimes goes out with a secret ingredient. She rides with the Loyal Bloodline MC as a prospect, and lately she's really into science. If you go down near her, check your arm.",
+      intro: "Allie Darling is my sweetheart (and my little menace). She's the warmest person in any room and she means every hug. She owns Wednesdays, a pink coffee shop where a drink sometimes goes out with a secret ingredient. She's a member of the Loyal Bloodline MC (and soon to be First Lady), and lately she's really into science. If you go down near her, check your arm.",
       backstory: "Allie lost her brother when she was fifteen. Law school ended over a professor named Jon, her fiancé, and then she lost her mom too. Jon isn't around anymore. Somewhere in all that, she stopped being scared of pain and got curious about it instead. Currently dating Bishop, the leader of the Loyal Bloodline.",
 
       facts: [
         ["Age",        "34"],
         ["Owns",       "Wednesdays"],
-        ["Club",       "Loyal Bloodline MC · prospect"],
+        ["Club",       "Loyal Bloodline MC · member, soon-to-be First Lady"],
         ["Works with", "LA Bridges"]
       ],
 
